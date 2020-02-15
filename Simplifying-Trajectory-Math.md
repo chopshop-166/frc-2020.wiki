@@ -31,7 +31,7 @@ Known Formula:
 >Now to solve for velocity, we need to manipulate the formula to solve for v. First let’s start to isolate v by adding `gx²/2v0²*cosθ²` to both sides and subtracting y.
 * `gx² / 2v0² * cos²θ = xtanθ - y`
 
->Next we can multiply both sides by multiplying each side by *2v0²\*cos²θ*.
+>Next we can multiply both sides by multiplying each side by `2v0²*cos²θ`.
 * `gx² = (xtanθ - y) * 2v0² * cos²θ`
 
 >Now is the funnest part! We get to divide the entire problem by everything that isn’t *v0²*!

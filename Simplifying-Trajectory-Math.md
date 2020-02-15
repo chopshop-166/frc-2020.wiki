@@ -2,7 +2,7 @@ Known Formula:
 
 * `x = vx * t`
 * `y = vy  * t - g  * t² / 2`
-* `vx = v0 * cos*
+* `vx = v0 * cos`
 * `vy = v0 * sin`
 * `t = x/vx`
 

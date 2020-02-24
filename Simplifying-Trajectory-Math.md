@@ -21,21 +21,21 @@ Known Formula:
 * `y = xtanθ - g(x / v0 * cosθ)² / 2`
 
 >To simplify this further, we can multiply g into x.
-* `g/1 * (x / v0*cosθ)² / 2 = gx² * v0² * cos²θ / 2`
+* `g/1 * (x / v0*cosθ)² / 2 = gx² * v²0 * cos²θ / 2`
 
 >Finally, we can put 2 into the denominator so we don’t have to divide by 2- and we get the final trajectory formula of:
-* `y = xtanθ - (gx²) / 2v0² * cos²θ`
+* `y = xtanθ - (gx²) / 2v²0 * cos²θ`
 
 ## Solving for Initial Velocity
 
->Now to solve for velocity, we need to manipulate the formula to solve for v. First let’s start to isolate v by adding `gx²/2v0²*cosθ²` to both sides and subtracting y.
-* `gx² / 2v0² * cos²θ = xtanθ - y`
+>Now to solve for velocity, we need to manipulate the formula to solve for v. First let’s start to isolate v by adding `gx²/2v²0*cosθ²` to both sides and subtracting y.
+* `gx² / 2v²0 * cos²θ = xtanθ - y`
 
->Next we can multiply both sides by multiplying each side by `2v0²*cos²θ`.
-* `gx² = (xtanθ - y) * 2v0² * cos²θ`
+>Next we can multiply both sides by multiplying each side by `2v²0*cos²θ`.
+* `gx² = (xtanθ - y) * 2v²0 * cos²θ`
 
->Now is the funnest part! We get to divide the entire problem by everything that isn’t *v0²*!
-* `gx² / (xtanθ - y) / cosθ² / 2 = v0²`
+>Now is the funnest part! We get to divide the entire problem by everything that isn’t *v²0*!
+* `gx² / (xtanθ - y) / cosθ² / 2 = v²0`
 
->Wooh! Now we can just take the square root of the whole thing to get rid of that pesky 2 on v0², to get a final velocity formula of:
-* `sqrt(gx²/xtanθ - y) / cosθ² = v0)`
+>Wooh! Now we can just take the square root of the whole thing to get rid of that pesky 2 on v²0, to get a final velocity formula of:
+* `sqrt((gx²/xtanθ - y) / cos²θ / 2) = v0`

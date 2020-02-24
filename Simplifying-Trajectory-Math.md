@@ -35,7 +35,7 @@ Known Formula:
 * `gx² = (xtanθ - y) * 2v²0 * cos²θ`
 
 >Now is the funnest part! We get to divide the entire problem by everything that isn’t *v²0*!
-* `gx² / (xtanθ - y) / cosθ² / 2 = v²0`
+* `gx² / (xtanθ - y) / cos²θ / 2 = v²0`
 
 >Wooh! Now we can just take the square root of the whole thing to get rid of that pesky 2 on v²0, to get a final velocity formula of:
 * `sqrt((gx²/xtanθ - y) / cos²θ / 2) = v0`
